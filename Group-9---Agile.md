@@ -23,4 +23,4 @@ Our Group Meeting Report 2 is [Here](https://github.com/Pinder13/Group-09/blob/m
 ## Resource Needs
 Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/master/resource_needs%20(1).docx)
 
-## Gant Chart 
+## Gantt Chart 
