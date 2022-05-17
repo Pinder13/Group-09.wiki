@@ -6,7 +6,7 @@
 * Maxwell Richard Sampson
 
 ## Group Meeting Report
-Our group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Group%20Meeting%20Report%20.docx)
+Our group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20.docx)
 
 ## Stakeholder Register
 Our Stakeholder register is [Here](https://github.com/Pinder13/Group-09/blob/master/Stake%20Holder%20Register%201.docx)
