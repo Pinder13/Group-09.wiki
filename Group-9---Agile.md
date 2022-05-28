@@ -6,11 +6,12 @@
 * Maxwell Richard Sampson
 
 ## Group Meeting Reports
-Our first group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20.docx)
-and our second group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20%202.docx)
+* Our First group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%201%20.docx)
+* Our Second group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20%202%20(1).docx)
+* Our third group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%203%20.docx)
 
 ## Stakeholder Register
-Our Stakeholder register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Stake%20Holder%20Register%201.docx)
+Our Stakeholder register is 
 
 ## Personas
 We have three personas that can be found follow -
