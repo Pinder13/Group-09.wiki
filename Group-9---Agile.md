@@ -29,6 +29,7 @@ Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/ma
 
 
 ## Risk Register
+Our Completed Risk Register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/risk_register%20final.docx)
 
 
 ## User Acceptance Test Report
