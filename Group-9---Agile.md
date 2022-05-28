@@ -11,7 +11,7 @@
 * Our third group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%203%20.docx)
 
 ## Stakeholder Register
-Our Stakeholder register is 
+Our Stakeholder register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Stake%20Holder%20Register%20.docx)
 
 ## Personas
 We have three personas that can be found follow -
