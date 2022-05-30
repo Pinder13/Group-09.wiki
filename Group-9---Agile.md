@@ -23,7 +23,7 @@ We have three personas that can be found follow -
 Our user review of the personas is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/User%20review.odt)
 
 ## Resource Needs
-Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/resource_needs%20(1).docx)
+Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Resource%20needs.docx)
 
 ## Gantt Chart 
 
