@@ -5,6 +5,16 @@
 * Joshua Thomas Harding
 * Maxwell Richard Sampson
 
+## Table of contents
+* [Group Meeting Reports](#group-meeting-reports)
+* [Stakeholder Register](#stakeholder-register)
+* [Personas](#personas)
+* [Resource Needs](#resource-needs)
+* [Gantt Chart](#gantt-chart)
+* [Risk Register](#risk-register)
+* [User Acceptance Test Report](#user-acceptance-test-report)
+* [Integration Website](#integration-website)
+
 ## Group Meeting Reports
 * Our First group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%201%20.docx)
 * Our Second group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20%202%20(1).docx)
@@ -19,7 +29,7 @@ We have three personas that can be found as follows -
 * [Persona 2](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.1).docx)
 * [Persona 3](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.2).docx)
 
-## Persona Review
+### Persona Review
 Our user review of the personas is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/User%20review.odt)
 
 ## Resource Needs
