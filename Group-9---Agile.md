@@ -26,13 +26,14 @@ Our user review of the personas is [Here](https://github.com/Pinder13/Group-09/b
 Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Resource%20needs.docx)
 
 ## Gantt Chart 
-
+Our Gantt chart can be seen [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20Gantt.png)
 
 ## Risk Register
 Our Completed Risk Register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/risk_register%20final.docx)
 
 
 ## User Acceptance Test Report
+Our user acceptance test report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20UAT.png)
 
 ## Integration Website
 Our Integration website is [Here](https://pinder13.github.io/Group-09/)
