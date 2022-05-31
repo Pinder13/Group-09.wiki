@@ -33,7 +33,7 @@ Our Completed Risk Register is [Here](https://github.com/Pinder13/Group-09/blob/
 
 
 ## User Acceptance Test Report
-Our User Acceptance Test Report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20UAT.png)
+![UAC](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20UAT.png)
 
 ## Integration Website
 Our Integration website is [Here](https://pinder13.github.io/Group-09/)
