@@ -8,13 +8,13 @@
 ## Group Meeting Reports
 * Our First group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%201%20.docx)
 * Our Second group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%20%202%20(1).docx)
-* Our third group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%203%20.docx)
+* Our Third group meeting report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%20Meeting%20Report%203%20.docx)
 
 ## Stakeholder Register
 Our Stakeholder register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Stake%20Holder%20Register%20.docx)
 
 ## Personas
-We have three personas that can be found follow -
+We have three personas that can be found as follows -
 * [Persona 1](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%201.0.docx)
 * [Persona 2](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.1).docx)
 * [Persona 3](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.2).docx)
@@ -33,7 +33,7 @@ Our Completed Risk Register is [Here](https://github.com/Pinder13/Group-09/blob/
 
 
 ## User Acceptance Test Report
-Our user acceptance test report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20UAT.png)
+Our User Acceptance Test Report is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20UAT.png)
 
 ## Integration Website
 Our Integration website is [Here](https://pinder13.github.io/Group-09/)
