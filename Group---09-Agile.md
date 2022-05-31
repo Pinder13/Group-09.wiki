@@ -25,8 +25,8 @@ Our Stakeholder register is [Here](https://github.com/Pinder13/Group-09/blob/mas
 
 ## Personas
 We have three personas that can be found as follows -
-* Ethan Hunt: [Persona 1](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%201.0.docx) 
-* Tom Cruise: [Persona 2](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.1).docx)
+* Tom Cruise: [Persona 1](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%201.0.docx) 
+* Ethan Hunt: [Persona 2](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.1).docx)
 * Elon Musk: [Persona 3](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/PERSONA%20TEMPLATE%20(1.2).docx)
 
 ### Persona Review
