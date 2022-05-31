@@ -36,7 +36,7 @@ Our user review of the personas is [Here](https://github.com/Pinder13/Group-09/b
 Our Completed Resource Needs [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Resource%20needs.docx)
 
 ## Gantt Chart 
-![Gantt Chart](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Group%209%20Gantt.png)
+Our completed Gantt Chart can be found [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/Iteration%202%20gantt%20chart.xlsx)
 
 ## Risk Register
 Our Completed Risk Register is [Here](https://github.com/Pinder13/Group-09/blob/master/Agile%20Assignment%20Docs/risk_register%20final.docx)
